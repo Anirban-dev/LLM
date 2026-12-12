@@ -1,1 +1,10 @@
 __pycache__
+*.pyc
+.venv/
+
+# Training artifacts: datasets, tokenizer, checkpoints (can be hundreds of MB)
+training/checkpoints/
+
+# Benchmark reports are machine-specific
+bench*.json
+bench*.csv
