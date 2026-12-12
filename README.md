@@ -185,6 +185,7 @@ for chunk in response:
 | **[TRAINING.md](docs/TRAINING.md)** | Full training guide: pre-training, fine-tuning, CLI chat, and quantization arguments. |
 | **[SERVER.md](docs/SERVER.md)** | Complete API specifications, JSON schema examples, and deployment options. |
 | **[NOTES.md](docs/NOTES.md)** | Hardware benchmarks, architectural decisions, and memory considerations. |
+| **[BENCHMARK.md](docs/BENCHMARK.md)** | Inference benchmark tool (TTFT, tokens/s, memory, KV cache, INT4/INT8) with measured CPU results. |
 
 ---
 

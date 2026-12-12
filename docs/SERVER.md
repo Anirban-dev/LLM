@@ -141,6 +141,8 @@ for chunk in resp:
 | `app/inference.py` | Inference engine handling generation & token streaming |
 | `app/model.py` | Transformer architecture definition |
 | `app/quant_utils.py` | Utilities for loading quantized checkpoints (INT4/INT2) |
+| `benchmark.py` | Inference latency / throughput / memory benchmark (see [BENCHMARK.md](BENCHMARK.md)) |
+| `tests/` | CPU-only unit tests: `uv run python -m unittest discover -s tests -v` |
 | `pyproject.toml` | `uv` project definition and dependencies |
 
 ---
